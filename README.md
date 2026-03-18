@@ -2,6 +2,22 @@
 
 CANIS ACADEMIA - Flutter App 🐾
 
+<img width="803" height="513" alt="image" src="https://github.com/user-attachments/assets/80420e3c-dd99-4575-9181-884e240a6834" />
+<img width="805" height="512" alt="image" src="https://github.com/user-attachments/assets/10f8a429-f050-4de8-ac57-2af304c43db3" />
+<img width="806" height="516" alt="image" src="https://github.com/user-attachments/assets/c0699e4b-c360-4602-8d0c-59caaf7469f9" />
+<img width="806" height="516" alt="image" src="https://github.com/user-attachments/assets/9ddb42fa-1482-4e04-96c2-3550cf20ddfb" />
+<img width="805" height="512" alt="image" src="https://github.com/user-attachments/assets/c0713e31-9408-41de-ac6b-ab542c6dd13a" />
+<img width="808" height="483" alt="image" src="https://github.com/user-attachments/assets/d4dd78ba-2a4e-46cc-9e16-616c66114ca2" />
+
+
+<img width="271" height="455" alt="image" src="https://github.com/user-attachments/assets/4b8f5a65-d3a3-49e3-8ba3-0c2e551bd04f" />
+<img width="267" height="455" alt="image" src="https://github.com/user-attachments/assets/631ba7c4-9fa5-4e11-b6e5-96672c37cc44" />
+<img width="265" height="456" alt="image" src="https://github.com/user-attachments/assets/d1796356-92d6-4ad7-9378-ea182cd1beb5" />
+<img width="263" height="456" alt="image" src="https://github.com/user-attachments/assets/a1182739-65fa-4ebc-ab03-af82d62745de" />
+<img width="267" height="454" alt="image" src="https://github.com/user-attachments/assets/bec1ccdc-629f-48bd-af6f-b64bd8db4579" />
+<img width="266" height="456" alt="image" src="https://github.com/user-attachments/assets/f2300269-eb38-4c97-94bd-21b331db98c0" />
+
+
 DartPad
 Lenguaje Dart Flutter. Crea una app para CANIS ACADEMIA en un solo archivo main.dart. Configura un Drawer con un encabezado sencillo que diga "MENÚ" y 5 opciones (Inicio, Cursos, Nosotros, Testimonios y Comprar curso) usando ListTile para navegar con rutas nombradas. La Pantalla de Inicio debe mostrar en su cuerpo (body) el logo del negocio de 200x200 px desde la red, el nombre de la empresa, dirección, teléfono 656 771 4723 y correo mariahsz@gmail.com. Cada página adicional debe tener un color de AppBar distinto y una imagen de 200x200 píxeles centrada traída desde GitHub (deja el espacio para la URL). Asegúrate de que todas las pantallas secundarias tengan su flechita o botón para regresar al inicio.
 
